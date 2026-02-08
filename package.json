@@ -1,0 +1,26 @@
+{
+  "name": "fest-traffic-navigator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node server.js",
+    "balancer": "node loadbalancer.js",
+    "scale": "node autoscaler.js",
+    "start-all": "concurrently \"npm run server\" \"npm run balancer\" \"npm run scale\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dockerode": "^4.0.9",
+    "express": "^5.2.1",
+    "http-proxy": "^1.18.1",
+    "systeminformation": "^5.30.7",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
